@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Breaking Barriers">
+  <rect width="160" height="160" rx="28" fill="#23323a"/>
+  <path d="M38 115 72 38l18 35 21-34 12 76-25-29-17 34-16-30Z" fill="#14b8c4"/>
+  <path d="m39 117 41-30 29 20 12 8-30-3-18 13Z" fill="#f5ad34"/>
+  <text x="80" y="143" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#fff">BB</text>
+</svg>
